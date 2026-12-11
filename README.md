@@ -4,5 +4,5 @@ DriveOSHUC Android update distribution
 <!-- driveos-latest:start -->
 ## Latest build
 
-[DriveOSHUC 2.6](2.6/README.md) · [Download APK](2.6/DriveOSHUC-2.6.apk)
+[DriveOSHUC 3.0](3.0/README.md) · [Download APK](3.0/DriveOSHUC-3.0.apk)
 <!-- driveos-latest:end -->
